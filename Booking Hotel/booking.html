@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KugaiWiln</title>
+    <link rel="stylesheet" href="booking.css">
+</head>
+<body>
+        <nav>
+            <ul>
+                <li><a href="">Home</a></li>
+                <li><a href="">About</a></li>
+                <li><a href="">Booking</a></li>
+                <li><a href="">Contact Us</a></li>
+            </ul>
+        </nav>
+
+        <section id="home">
+            <h1>KugaiWiln</h1>
+            <p>Temukan Hotel Nyaman untuk Liburan Anda</p>
+            <h4>Booking sekarang juga</h4>
+            <a href="#booking">Booking</a>
+        </section>
+        <section id="about">
+            <h1>Kategori</h1>
+            <div class="card1">
+                <h3>Harga : Rp.350.000/Malam</h3>
+                <h1>Standar</h1>
+                <h3>Fasilitas</h3>
+                <ul>
+                    <li>Tempat tidur standar</li>
+                    <li>AC</li>
+                    <li>Wifi</li>
+                    <li>Kamar mandi</li>
+                    <a href="#booking">Pesan Sekarang</a>
+                </ul>
+            </div>
+            <div class="card2">
+                <h3>Harga : Rp.650.000/Malam</h3>
+                <h1>VIP</h1>
+                <h3>Fasilitas</h3>
+                <ul>
+                    <li>Kamar lebih luas</li>
+                    <li>TV</li>
+                    <li>Sarapan</li>
+                    <li>Mini bar</li>
+                    <a href="#booking">Pesan Sekarang</a>
+                </ul>
+            </div>
+            <div class="card3">
+                <h3>Harga : Rp.1.000.000/Malam</h3>
+                <h1>Premium</h1>
+                <h3>Fasilitas</h3>
+                <ul>
+                    <li>Kamar mewah</li>
+                    <li>Bathtub</li>
+                    <li>View Terbaik</li>
+                    <li>Layanan Khusus</li>
+                    <a href="#booking">Pesan Sekarang</a>
+                </ul>
+            </div>
+        </section>
+        <section id="booking">
+            <h1>
+                Form Data Pemesan
+            </h1>
+            <form id="bookingForm">
+                <label>Nama Lengkap</label>
+                <input type="text" id="nama" required>
+                        
+                <label>Email</label>
+                <input type="email" id="email" required>
+                        
+                <label>Nomor Telepon</label>
+                <input type="tel" id="telepon" required>
+                        
+                <label>Kategori Kamar</label>
+                <select id="kategori">
+                    <option value="Standar">Standar</option>
+                    <option value="VIP">VIP</option>
+                    <option value="Premium">Premium</option>
+                </select>
+            
+                <label>Jumlah Malam</label>
+                <input type="number" id="malam" value="1" min="1">
+            
+                <label>Catatan Khusus</label>
+                <textarea id="catatan"></textarea>
+            
+                <button type="button" onclick="konfirmasi()">Konfirmasi Booking</button>
+            </form>
+            <div id="konfirmasi" style="display: none;"></div>
+        </section>
+        <section id="contact">
+
+        </section>
+        <script>
+            function konfirmasi() {
+                const nama = document.getElementById("nama").value;
+                const email = document.getElementById("email").value;
+                const kategori = document.getElementById("kategori").value;
+                const malam = parseInt(document.getElementById("nama").value);
+            
+
+                let harga = 0;
+                if (kategori === "Standar") harga = 350000;
+                if (kategori === "VIP") harga = 650000;
+                if (kategori === "Premium") harga = 1000000;
+
+                const total = harga * malam;
+
+                document.getElementById("konfirmasi").style.display = "block";
+                document.getElementById("konfirmasi").innerHTML = `
+                    <h2>Konfirmasi Booking</h2>
+                    <p><strong>Nama:</strong> ${nama}</p>
+                    <p><strong>Email:</strong> ${email}</p>
+                    <p><strong>Kategori Kamar:</strong> ${kategori}</p>
+                    <p><strong>Harga / Malam:</strong> Rp ${harga.toLocaleString()}</p>
+                    <p><strong>Jumlah Malam:</strong> ${malam}</p>
+                    <p><strong>Total:</strong> Rp ${total.toLocaleString()}</p>
+
+                    <input type="checkbox" id="setuju"> Saya setuju dengan syarat & ketentuan
+                    <br><br>
+
+                    <button onclick="lanjutPembayaran(${total})">
+                        Lanjut ke Pembayaran
+                    </button>
+                `;  
+            }
+        </script>
+</body>
+</html>
