@@ -1,133 +1,469 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>KugaiWiln</title>
+    <title>KugaiWiln — Hotel Mewah & Nyaman</title>
+    <meta name="description"
+        content="KugaiWiln Hotel - Temukan pengalaman menginap mewah dan nyaman. Booking kamar Regular, Premium, dan VIP sekarang.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="booking.css">
 </head>
+
 <body>
-        <nav>
-            <ul>
-                <li><a href="">Home</a></li>
-                <li><a href="">About</a></li>
-                <li><a href="">Booking</a></li>
-                <li><a href="">Contact Us</a></li>
-            </ul>
-        </nav>
 
-        <section id="home">
-            <h1>KugaiWiln</h1>
-            <p>Temukan Hotel Nyaman untuk Liburan Anda</p>
-            <h4>Booking sekarang juga</h4>
-            <a href="#booking">Booking</a>
-        </section>
-        <section id="about">
-            <h1>Kategori</h1>
-            <div class="card1">
-                <h3>Harga : Rp.350.000/Malam</h3>
-                <h1>Standar</h1>
-                <h3>Fasilitas</h3>
-                <ul>
-                    <li>Tempat tidur standar</li>
-                    <li>AC</li>
-                    <li>Wifi</li>
-                    <li>Kamar mandi</li>
-                    <a href="#booking">Pesan Sekarang</a>
-                </ul>
+    <!-- ========== NAVBAR ========== -->
+    <nav class="navbar" id="navbar">
+        <ul class="nav-list">
+            <li><a href="#home" class="nav-link active">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li class="nav-profile">
+                <div class="profile-avatar">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path
+                            d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z" />
+                    </svg>
+                </div>
+                <span class="profile-name">Petugas</span>
+            </li>
+            <li><a href="#booking" class="nav-link">Booking</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- ========== HOME ========== -->
+    <section id="home" class="home-section">
+        <div class="home-overlay"></div>
+        <div class="home-content">
+            <p class="home-subtitle animate-fade-up">Selamat Datang di</p>
+            <h1 class="home-title animate-fade-up delay-1">KugaiWiln</h1>
+            <p class="home-tagline animate-fade-up delay-2">Temukan Pengalaman Menginap Mewah & Tak Terlupakan</p>
+            <a href="#booking" class="btn-cta animate-fade-up delay-3" id="ctaButton">
+                <span>Booking Sekarang</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20">
+                    <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+            </a>
+        </div>
+        <div class="scroll-indicator animate-fade-up delay-4">
+            <div class="scroll-mouse">
+                <div class="scroll-dot"></div>
             </div>
-            <div class="card2">
-                <h3>Harga : Rp.650.000/Malam</h3>
-                <h1>VIP</h1>
-                <h3>Fasilitas</h3>
-                <ul>
-                    <li>Kamar lebih luas</li>
-                    <li>TV</li>
-                    <li>Sarapan</li>
-                    <li>Mini bar</li>
-                    <a href="#booking">Pesan Sekarang</a>
-                </ul>
+        </div>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section id="about" class="about-section">
+        <div class="section-header">
+            <p class="section-label">Tentang Kami</p>
+            <h2 class="section-title">Kenali KugaiWiln</h2>
+        </div>
+        <div class="about-container">
+            <!-- Kiri: Deskripsi -->
+            <div class="about-description">
+                <h3>Hotel Bintang Lima di Jantung Kota</h3>
+                <p>KugaiWiln adalah hotel mewah yang menggabungkan keeleganan modern dengan kenyamanan khas Indonesia.
+                    Terletak di lokasi strategis, hotel kami menawarkan pemandangan kota yang memukau dan akses mudah ke
+                    berbagai destinasi wisata.</p>
+                <p>Dengan lebih dari 150 kamar yang dirancang secara apik, restoran fine dining, spa eksklusif, dan
+                    kolam renang infinity, kami berkomitmen memberikan pengalaman menginap yang tak terlupakan bagi
+                    setiap tamu.</p>
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">150+</span>
+                        <span class="stat-label">Kamar Mewah</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">4.9</span>
+                        <span class="stat-label">Rating Tamu</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">10K+</span>
+                        <span class="stat-label">Tamu Puas</span>
+                    </div>
+                </div>
             </div>
-            <div class="card3">
-                <h3>Harga : Rp.1.000.000/Malam</h3>
-                <h1>Premium</h1>
-                <h3>Fasilitas</h3>
-                <ul>
-                    <li>Kamar mewah</li>
-                    <li>Bathtub</li>
-                    <li>View Terbaik</li>
-                    <li>Layanan Khusus</li>
-                    <a href="#booking">Pesan Sekarang</a>
-                </ul>
-            </div>
-        </section>
-        <section id="booking">
-            <h1>
-                Form Data Pemesan
-            </h1>
-            <form id="bookingForm">
-                <label>Nama Lengkap</label>
-                <input type="text" id="nama" required>
-                        
-                <label>Email</label>
-                <input type="email" id="email" required>
-                        
-                <label>Nomor Telepon</label>
-                <input type="tel" id="telepon" required>
-                        
-                <label>Kategori Kamar</label>
-                <select id="kategori">
-                    <option value="Standar">Standar</option>
-                    <option value="VIP">VIP</option>
-                    <option value="Premium">Premium</option>
-                </select>
-            
-                <label>Jumlah Malam</label>
-                <input type="number" id="malam" value="1" min="1">
-            
-                <label>Catatan Khusus</label>
-                <textarea id="catatan"></textarea>
-            
-                <button type="button" onclick="konfirmasi()">Konfirmasi Booking</button>
-            </form>
-            <div id="konfirmasi" style="display: none;"></div>
-        </section>
-        <section id="contact">
 
-        </section>
-        <script>
-            function konfirmasi() {
-                const nama = document.getElementById("nama").value;
-                const email = document.getElementById("email").value;
-                const kategori = document.getElementById("kategori").value;
-                const malam = parseInt(document.getElementById("nama").value);
-            
+            <!-- Kanan: Carousel Kategori Kamar -->
+            <div class="room-carousel-wrapper">
+                <h3 class="carousel-title">Kategori Kamar</h3>
+                <div class="room-carousel" id="roomCarousel">
+                    <div class="carousel-track" id="carouselTrack">
+                        <!-- Card Regular -->
+                        <div class="room-card" data-category="regular">
+                            <div class="room-card-badge">Regular</div>
+                            <div class="room-card-icon">
+                                <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="8" y="28" width="48" height="24" rx="4" />
+                                    <path d="M16 28v-8a4 4 0 014-4h24a4 4 0 014 4v8" />
+                                    <path d="M8 40h48" />
+                                    <rect x="12" y="52" width="8" height="4" rx="1" />
+                                    <rect x="44" y="52" width="8" height="4" rx="1" />
+                                </svg>
+                            </div>
+                            <h4 class="room-card-title">Standar</h4>
+                            <p class="room-card-price">Rp 350.000<span>/malam</span></p>
+                            <ul class="room-card-features">
+                                <li>Tempat tidur standar</li>
+                                <li>AC & WiFi</li>
+                                <li>Kamar mandi</li>
+                                <li>TV LED 32"</li>
+                            </ul>
+                            <a href="#booking" class="room-card-btn">Pesan Sekarang</a>
+                        </div>
 
-                let harga = 0;
-                if (kategori === "Standar") harga = 350000;
-                if (kategori === "VIP") harga = 650000;
-                if (kategori === "Premium") harga = 1000000;
+                        <!-- Card Premium -->
+                        <div class="room-card" data-category="premium">
+                            <div class="room-card-badge premium">Premium</div>
+                            <div class="room-card-icon">
+                                <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="4" y="24" width="56" height="28" rx="4" />
+                                    <path d="M12 24v-8a4 4 0 014-4h32a4 4 0 014 4v8" />
+                                    <path d="M4 38h56" />
+                                    <circle cx="32" cy="10" r="4" />
+                                    <rect x="8" y="52" width="10" height="4" rx="1" />
+                                    <rect x="46" y="52" width="10" height="4" rx="1" />
+                                </svg>
+                            </div>
+                            <h4 class="room-card-title">Premium</h4>
+                            <p class="room-card-price">Rp 1.000.000<span>/malam</span></p>
+                            <ul class="room-card-features">
+                                <li>Kamar mewah luas</li>
+                                <li>Bathtub & Shower</li>
+                                <li>View terbaik</li>
+                                <li>Layanan khusus 24 jam</li>
+                            </ul>
+                            <a href="#booking" class="room-card-btn">Pesan Sekarang</a>
+                        </div>
 
-                const total = harga * malam;
-
-                document.getElementById("konfirmasi").style.display = "block";
-                document.getElementById("konfirmasi").innerHTML = `
-                    <h2>Konfirmasi Booking</h2>
-                    <p><strong>Nama:</strong> ${nama}</p>
-                    <p><strong>Email:</strong> ${email}</p>
-                    <p><strong>Kategori Kamar:</strong> ${kategori}</p>
-                    <p><strong>Harga / Malam:</strong> Rp ${harga.toLocaleString()}</p>
-                    <p><strong>Jumlah Malam:</strong> ${malam}</p>
-                    <p><strong>Total:</strong> Rp ${total.toLocaleString()}</p>
-
-                    <input type="checkbox" id="setuju"> Saya setuju dengan syarat & ketentuan
-                    <br><br>
-
-                    <button onclick="lanjutPembayaran(${total})">
-                        Lanjut ke Pembayaran
+                        <!-- Card VIP -->
+                        <div class="room-card" data-category="vip">
+                            <div class="room-card-badge vip">VIP</div>
+                            <div class="room-card-icon">
+                                <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="2" y="22" width="60" height="30" rx="6" />
+                                    <path d="M10 22v-8a6 6 0 016-6h32a6 6 0 016 6v8" />
+                                    <path d="M2 36h60" />
+                                    <path d="M28 4l4-2 4 2" />
+                                    <path d="M24 4l8-4 8 4" />
+                                    <rect x="6" y="52" width="12" height="5" rx="2" />
+                                    <rect x="46" y="52" width="12" height="5" rx="2" />
+                                </svg>
+                            </div>
+                            <h4 class="room-card-title">VIP</h4>
+                            <p class="room-card-price">Rp 650.000<span>/malam</span></p>
+                            <ul class="room-card-features">
+                                <li>Kamar lebih luas</li>
+                                <li>TV & Mini bar</li>
+                                <li>Sarapan gratis</li>
+                                <li>Akses lounge VIP</li>
+                            </ul>
+                            <a href="#booking" class="room-card-btn">Pesan Sekarang</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-controls">
+                    <button class="carousel-btn" id="prevBtn" aria-label="Previous room">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M15 19l-7-7 7-7" />
+                        </svg>
                     </button>
-                `;  
-            }
-        </script>
+                    <div class="carousel-dots" id="carouselDots">
+                        <span class="dot active"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                    </div>
+                    <button class="carousel-btn" id="nextBtn" aria-label="Next room">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M9 5l7 7-7 7" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FORM BOOKING ========== -->
+    <section id="booking" class="booking-section">
+        <div class="form-pocket" id="formPocket">
+            <button class="pocket-toggle" id="pocketToggle">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24" height="24">
+                    <path d="M7 11l5-5 5 5" />
+                </svg>
+                <span>Buka Form Booking</span>
+            </button>
+        </div>
+
+        <div class="form-container" id="formContainer">
+            <div class="form-header">
+                <h2>Booking Kamar</h2>
+                <p>Isi formulir di bawah untuk memesan kamar impian Anda</p>
+            </div>
+
+            <!-- Step Indicator -->
+            <div class="step-indicator">
+                <div class="step active" data-step="1">
+                    <div class="step-circle">1</div>
+                    <span class="step-text">Data Tamu</span>
+                </div>
+                <div class="step-line active"></div>
+                <div class="step" data-step="2">
+                    <div class="step-circle">2</div>
+                    <span class="step-text">Pilih Kamar</span>
+                </div>
+                <div class="step-line"></div>
+                <div class="step" data-step="3">
+                    <div class="step-circle">3</div>
+                    <span class="step-text">Pembayaran</span>
+                </div>
+            </div>
+
+            <form id="bookingForm" novalidate>
+                <!-- Step 1: Data Tamu -->
+                <div class="form-step active" id="step1">
+                    <h3>Data Tamu</h3>
+                    <div class="form-group">
+                        <label for="nama">Nama Lengkap</label>
+                        <input type="text" id="nama" placeholder="Masukkan nama lengkap" required>
+                        <span class="error-msg" id="namaError"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" placeholder="contoh@email.com" required>
+                        <span class="error-msg" id="emailError"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="telepon">Nomor Telepon</label>
+                        <input type="tel" id="telepon" placeholder="08xxxxxxxxxx" required>
+                        <span class="error-msg" id="teleponError"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="jumlahTamu">Jumlah Tamu</label>
+                        <input type="number" id="jumlahTamu" value="1" min="1" max="10">
+                    </div>
+                    <div class="form-actions">
+                        <div></div>
+                        <button type="button" class="btn-next" id="toStep2">
+                            Selanjutnya
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18"
+                                height="18">
+                                <path d="M5 12h14M12 5l7 7-7 7" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Step 2: Pemilihan Kamar -->
+                <div class="form-step" id="step2">
+                    <h3>Pemilihan Kamar</h3>
+                    <div class="form-group">
+                        <label for="kategori">Kategori Kamar</label>
+                        <select id="kategori">
+                            <option value="" disabled selected>Pilih kategori</option>
+                            <option value="Standar">Regular — Rp 350.000/malam</option>
+                            <option value="VIP">VIP — Rp 650.000/malam</option>
+                            <option value="Premium">Premium — Rp 1.000.000/malam</option>
+                        </select>
+                        <span class="error-msg" id="kategoriError"></span>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="checkin">Check-in</label>
+                            <input type="date" id="checkin" required>
+                            <span class="error-msg" id="checkinError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="checkout">Check-out</label>
+                            <input type="date" id="checkout" required>
+                            <span class="error-msg" id="checkoutError"></span>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="catatan">Catatan Khusus</label>
+                        <textarea id="catatan" rows="3" placeholder="Permintaan khusus (opsional)"></textarea>
+                    </div>
+                    <div class="form-actions">
+                        <button type="button" class="btn-prev" id="backToStep1">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18"
+                                height="18">
+                                <path d="M19 12H5M12 19l-7-7 7-7" />
+                            </svg>
+                            Kembali
+                        </button>
+                        <button type="button" class="btn-next" id="toStep3">
+                            Selanjutnya
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18"
+                                height="18">
+                                <path d="M5 12h14M12 5l7 7-7 7" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Step 3: Metode Pembayaran -->
+                <div class="form-step" id="step3">
+                    <h3>Metode Pembayaran</h3>
+
+                    <div class="booking-summary" id="bookingSummary">
+                        <!-- Filled by JS -->
+                    </div>
+
+                    <div class="payment-methods">
+                        <label class="payment-option">
+                            <input type="radio" name="payment" value="transfer" checked>
+                            <div class="payment-card">
+                                <div class="payment-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                        width="28" height="28">
+                                        <rect x="2" y="5" width="20" height="14" rx="2" />
+                                        <path d="M2 10h20" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <strong>Transfer Bank</strong>
+                                    <p>BCA, BNI, Mandiri, BRI</p>
+                                </div>
+                            </div>
+                        </label>
+                        <label class="payment-option">
+                            <input type="radio" name="payment" value="ewallet">
+                            <div class="payment-card">
+                                <div class="payment-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                        width="28" height="28">
+                                        <rect x="3" y="6" width="18" height="12" rx="2" />
+                                        <circle cx="16" cy="12" r="2" />
+                                        <path d="M3 10h4a2 2 0 012 2v0a2 2 0 01-2 2H3" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <strong>E-Wallet</strong>
+                                    <p>GoPay, OVO, DANA, ShopeePay</p>
+                                </div>
+                            </div>
+                        </label>
+                        <label class="payment-option">
+                            <input type="radio" name="payment" value="credit">
+                            <div class="payment-card">
+                                <div class="payment-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                        width="28" height="28">
+                                        <rect x="1" y="4" width="22" height="16" rx="3" />
+                                        <path d="M1 9h22" />
+                                        <path d="M5 15h4" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <strong>Kartu Kredit</strong>
+                                    <p>Visa, Mastercard, JCB</p>
+                                </div>
+                            </div>
+                        </label>
+                    </div>
+
+                    <div class="form-group checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="setuju" required>
+                            <span>Saya setuju dengan <a href="#">syarat & ketentuan</a> yang berlaku</span>
+                        </label>
+                        <span class="error-msg" id="setujuError"></span>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="button" class="btn-prev" id="backToStep2">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18"
+                                height="18">
+                                <path d="M19 12H5M12 19l-7-7 7-7" />
+                            </svg>
+                            Kembali
+                        </button>
+                        <button type="button" class="btn-submit" id="submitBooking">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18"
+                                height="18">
+                                <path d="M5 13l4 4L19 7" />
+                            </svg>
+                            Konfirmasi Booking
+                        </button>
+                    </div>
+                </div>
+            </form>
+
+            <!-- Success Message -->
+            <div class="success-message" id="successMessage">
+                <div class="success-icon">
+                    <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3">
+                        <circle cx="32" cy="32" r="28" />
+                        <path d="M20 32l8 8 16-16" />
+                    </svg>
+                </div>
+                <h3>Booking Berhasil!</h3>
+                <p>Terima kasih telah memesan kamar di KugaiWiln. Detail booking telah dikirim ke email Anda.</p>
+                <button type="button" class="btn-cta" id="resetForm">Booking Lagi</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section id="contact" class="contact-section">
+        <div class="section-header">
+            <p class="section-label">Hubungi Kami</p>
+            <h2 class="section-title">Kami Siap Membantu Anda</h2>
+        </div>
+        <div class="contact-grid">
+            <a href="https://wa.me/6281234567890" target="_blank" class="contact-card" id="contactWhatsapp">
+                <div class="contact-icon whatsapp">
+                    <svg viewBox="0 0 24 24" fill="currentColor" width="32" height="32">
+                        <path
+                            d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+                    </svg>
+                </div>
+                <h4>WhatsApp</h4>
+                <p>+62 812-3456-7890</p>
+            </a>
+            <a href="https://instagram.com/kugaiwiln" target="_blank" class="contact-card" id="contactInstagram">
+                <div class="contact-icon instagram">
+                    <svg viewBox="0 0 24 24" fill="currentColor" width="32" height="32">
+                        <path
+                            d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+                    </svg>
+                </div>
+                <h4>Instagram</h4>
+                <p>@kugaiwiln</p>
+            </a>
+            <a href="tel:+622112345678" class="contact-card" id="contactPhone">
+                <div class="contact-icon phone">
+                    <svg viewBox="0 0 24 24" fill="currentColor" width="32" height="32">
+                        <path
+                            d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+                    </svg>
+                </div>
+                <h4>Telepon</h4>
+                <p>(021) 1234-5678</p>
+            </a>
+            <a href="https://x.com/kugaiwiln" target="_blank" class="contact-card" id="contactX">
+                <div class="contact-icon twitter-x">
+                    <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28">
+                        <path
+                            d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                    </svg>
+                </div>
+                <h4>X (Twitter)</h4>
+                <p>@kugaiwiln</p>
+            </a>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <p>&copy; 2026 KugaiWiln Hotel. All rights reserved.</p>
+    </footer>
+
+    <script src="booking.js"></script>
 </body>
+
 </html>
