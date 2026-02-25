@@ -317,8 +317,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
         let harga = 0;
         if (kategori === 'Standar') harga = 350000;
-        if (kategori === 'VIP') harga = 650000;
-        if (kategori === 'Premium') harga = 1000000;
+        if (kategori === 'VIP') harga = 1000000;
+        if (kategori === 'Premium') harga = 650000;
 
         const nights = Math.ceil((new Date(checkout) - new Date(checkin)) / (1000 * 60 * 60 * 24));
         const total = harga * nights;

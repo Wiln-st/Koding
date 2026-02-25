@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KugaiWiln — Login & Register</title>
+    <meta name="description" content="Login atau daftar akun KugaiWiln Hotel untuk menikmati layanan booking premium.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+
+    <!-- Background decorations -->
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+
+    <!-- Back button -->
+    <a href="booking.html" class="back-btn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18">
+            <path d="M19 12H5M12 19l-7-7 7-7" />
+        </svg>
+        Kembali ke Hotel
+    </a>
+
+    <!-- Main card container -->
+    <div class="auth-wrapper">
+
+        <!-- Left panel — branding -->
+        <div class="brand-panel">
+            <div class="brand-content">
+                <p class="brand-label">Selamat Datang di</p>
+                <h1 class="brand-title">KugaiWiln</h1>
+                <p class="brand-tagline">Hotel mewah bintang lima di jantung kota. Rasakan pengalaman menginap tak
+                    terlupakan.</p>
+                <div class="brand-stats">
+                    <div class="brand-stat">
+                        <span class="bstat-num">150+</span>
+                        <span class="bstat-lbl">Kamar</span>
+                    </div>
+                    <div class="brand-stat">
+                        <span class="bstat-num">4.9★</span>
+                        <span class="bstat-lbl">Rating</span>
+                    </div>
+                    <div class="brand-stat">
+                        <span class="bstat-num">10K+</span>
+                        <span class="bstat-lbl">Tamu</span>
+                    </div>
+                </div>
+            </div>
+            <div class="brand-overlay"></div>
+        </div>
+
+        <!-- Right panel — forms -->
+        <div class="form-panel">
+
+            <!-- Tab switcher -->
+            <div class="tab-switcher">
+                <button class="tab-btn active" id="tabLogin">Masuk</button>
+                <button class="tab-btn" id="tabRegister">Daftar</button>
+                <div class="tab-indicator"></div>
+            </div>
+
+            <!-- Sliding forms wrapper -->
+            <div class="forms-slider" id="formsSlider">
+
+                <!-- LOGIN FORM -->
+                <div class="form-slide" id="loginForm">
+                    <div class="form-head">
+                        <h2>Masuk ke Akun</h2>
+                        <p>Selamat datang kembali, Petugas!</p>
+                    </div>
+                    <form id="loginFormEl" novalidate>
+                        <div class="field-group">
+                            <label for="loginEmail">Email</label>
+                            <div class="input-wrapper">
+                                <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.5">
+                                    <path
+                                        d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                                    <polyline points="22,6 12,13 2,6" />
+                                </svg>
+                                <input type="email" id="loginEmail" placeholder="contoh@email.com" required>
+                            </div>
+                            <span class="field-error" id="loginEmailErr"></span>
+                        </div>
+                        <div class="field-group">
+                            <label for="loginPassword">Password</label>
+                            <div class="input-wrapper">
+                                <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.5">
+                                    <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+                                    <path d="M7 11V7a5 5 0 0110 0v4" />
+                                </svg>
+                                <input type="password" id="loginPassword" placeholder="Masukkan password" required>
+                                <button type="button" class="eye-toggle" id="eyeLogin" aria-label="Toggle password">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                        width="18" height="18">
+                                        <path d="M1 12S5 4 12 4s11 8 11 8-4 8-11 8S1 12 1 12z" />
+                                        <circle cx="12" cy="12" r="3" />
+                                    </svg>
+                                </button>
+                            </div>
+                            <span class="field-error" id="loginPassErr"></span>
+                        </div>
+                        <div class="form-extra">
+                            <label class="remember-me">
+                                <input type="checkbox" id="remember">
+                                <span>Ingat saya</span>
+                            </label>
+                            <a href="#" class="forgot-link">Lupa password?</a>
+                        </div>
+                        <button type="submit" class="submit-btn" id="loginSubmit">
+                            <span>Masuk</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18"
+                                height="18">
+                                <path d="M5 12h14M12 5l7 7-7 7" />
+                            </svg>
+                        </button>
+                    </form>
+                    <p class="switch-text">Belum punya akun? <button class="switch-btn" id="goRegister">Daftar
+                            sekarang</button></p>
+                </div>
+
+                <!-- REGISTER FORM -->
+                <div class="form-slide" id="registerForm">
+                    <div class="form-head">
+                        <h2>Buat Akun Baru</h2>
+                        <p>Bergabung dan nikmati kemewahan KugaiWiln.</p>
+                    </div>
+                    <form id="registerFormEl" novalidate>
+                        <div class="field-group">
+                            <label for="regName">Nama Lengkap</label>
+                            <div class="input-wrapper">
+                                <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.5">
+                                    <path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2" />
+                                    <circle cx="12" cy="7" r="4" />
+                                </svg>
+                                <input type="text" id="regName" placeholder="Nama lengkap Anda" required>
+                            </div>
+                            <span class="field-error" id="regNameErr"></span>
+                        </div>
+                        <div class="field-group">
+                            <label for="regEmail">Email</label>
+                            <div class="input-wrapper">
+                                <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.5">
+                                    <path
+                                        d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                                    <polyline points="22,6 12,13 2,6" />
+                                </svg>
+                                <input type="email" id="regEmail" placeholder="contoh@email.com" required>
+                            </div>
+                            <span class="field-error" id="regEmailErr"></span>
+                        </div>
+                        <div class="field-group">
+                            <label for="regPhone">Nomor Telepon</label>
+                            <div class="input-wrapper">
+                                <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.5">
+                                    <path
+                                        d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.68A2 2 0 012 .18h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14v2.92z" />
+                                </svg>
+                                <input type="tel" id="regPhone" placeholder="08xxxxxxxxxx" required>
+                            </div>
+                            <span class="field-error" id="regPhoneErr"></span>
+                        </div>
+                        <div class="field-group">
+                            <label for="regPassword">Password</label>
+                            <div class="input-wrapper">
+                                <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.5">
+                                    <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+                                    <path d="M7 11V7a5 5 0 0110 0v4" />
+                                </svg>
+                                <input type="password" id="regPassword" placeholder="Minimal 8 karakter" required>
+                                <button type="button" class="eye-toggle" id="eyeReg" aria-label="Toggle password">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                        width="18" height="18">
+                                        <path d="M1 12S5 4 12 4s11 8 11 8-4 8-11 8S1 12 1 12z" />
+                                        <circle cx="12" cy="12" r="3" />
+                                    </svg>
+                                </button>
+                            </div>
+                            <span class="field-error" id="regPassErr"></span>
+                        </div>
+                        <div class="field-group">
+                            <label class="checkbox-lbl">
+                                <input type="checkbox" id="agreeTerms">
+                                <span>Saya setuju dengan <a href="#">Syarat & Ketentuan</a></span>
+                            </label>
+                            <span class="field-error" id="regTermsErr"></span>
+                        </div>
+                        <button type="submit" class="submit-btn" id="registerSubmit">
+                            <span>Buat Akun</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18"
+                                height="18">
+                                <path d="M16 21v-2a4 4 0 00-4-4H6a4 4 0 00-4 4v2" />
+                                <circle cx="9" cy="7" r="4" />
+                                <path d="M22 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75" />
+                            </svg>
+                        </button>
+                    </form>
+                    <p class="switch-text">Sudah punya akun? <button class="switch-btn" id="goLogin">Masuk
+                            sekarang</button></p>
+                </div>
+
+            </div><!-- /forms-slider -->
+
+        </div><!-- /form-panel -->
+    </div><!-- /auth-wrapper -->
+
+    <script src="login.js"></script>
+</body>
+
+</html>
