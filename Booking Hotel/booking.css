@@ -184,7 +184,8 @@ ul {
     border-bottom: 6px solid rgba(255, 255, 255, 0.1);
 }
 
-.nav-profile:hover .profile-dropdown {
+.nav-profile:hover .profile-dropdown,
+.nav-profile.open .profile-dropdown {
     opacity: 1;
     visibility: visible;
     transform: translateX(-50%) translateY(0);

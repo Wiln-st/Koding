@@ -36,6 +36,24 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
+    // ===========================
+    // PROFILE DROPDOWN — Click Toggle
+    // ===========================
+    const navProfile = document.querySelector('.nav-profile');
+
+    if (navProfile) {
+        // Toggle dropdown on profile click
+        navProfile.addEventListener('click', (e) => {
+            e.stopPropagation();
+            navProfile.classList.toggle('open');
+        });
+
+        // Close dropdown when clicking anywhere else
+        document.addEventListener('click', () => {
+            navProfile.classList.remove('open');
+        });
+    }
+
     // Smooth scroll for nav links
     navLinks.forEach(link => {
         link.addEventListener('click', (e) => {
